@@ -21,7 +21,10 @@ p{
 #cd{
     color: orange;
     background-color: wheat;
-    font-size: 30%;
+    font-size: 60%;
+    padding: 10px 20px 30 px;
+    margin: 30px 40px;
+    border: 5px dotted;
 }
 
 #hd{
@@ -29,9 +32,17 @@ p{
     background-color: darkblue;
     text-align: center;
     font-size: 10rem;
+    padding: 20px;
 }
 #hd2{
     color: rgb(rgb(163, 6, 6));
     background-color: brown;
     font-size: 20em;
 }
+div{
+    padding: 10px 10px;
+    margin: 20px;
+    border: 15px solid brown;
+
+}
+
