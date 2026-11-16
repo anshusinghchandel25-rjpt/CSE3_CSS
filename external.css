@@ -1,0 +1,37 @@
+p{
+    color: aquamarine;
+    background-color: brown;
+}
+
+.cse3{
+    color: green;
+    background-color: yellow;
+}
+
+.abes{
+    color: red;
+    background-color: lightgray;
+}
+
+#ab{
+    color: whitesmoke;
+    background-color: aqua;
+}
+
+#cd{
+    color: orange;
+    background-color: wheat;
+    font-size: 30%;
+}
+
+#hd{
+    color: rgb(255,255,255);
+    background-color: darkblue;
+    text-align: center;
+    font-size: 10rem;
+}
+#hd2{
+    color: rgb(rgb(163, 6, 6));
+    background-color: brown;
+    font-size: 20em;
+}
